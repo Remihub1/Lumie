@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Letter to Lumie</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Cormorant+Garamond:wght@400;500&family=Great+Vibes&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+--pink:#ffc0cb;
+--blush:#ffe4e1;
+--gold:#d4af37;
+--deepgold:#b8962e;
+--black:#111111;
+}
+
+body{
+
+margin:0;
+font-family:'Cormorant Garamond',serif;
+background:linear-gradient(135deg,#ffe4e1,#ffc0cb,#fff5f5);
+color:#111;
+overflow-x:hidden;
+
+}
+
+.container{
+
+max-width:800px;
+margin:auto;
+padding:40px 20px;
+text-align:center;
+
+}
+
+h1{
+
+font-family:'Great Vibes',cursive;
+font-size:60px;
+margin-bottom:10px;
+opacity:0;
+animation:fade 3s forwards;
+
+}
+
+.subtitle{
+
+font-family:'Playfair Display',serif;
+font-size:18px;
+color:#b8962e;
+margin-bottom:60px;
+opacity:0;
+animation:fade 5s forwards;
+
+}
+
+.letter{
+
+text-align:left;
+font-size:20px;
+line-height:1.8;
+opacity:0;
+animation:fade 6s forwards;
+
+}
+
+.card{
+
+margin-top:60px;
+background:white;
+padding:30px;
+border-radius:15px;
+box-shadow:0 10px 30px rgba(0,0,0,0.1);
+opacity:0;
+animation:fade 7s forwards;
+
+}
+
+.affirmation{
+
+font-size:24px;
+margin-bottom:20px;
+
+}
+
+button{
+
+padding:10px 25px;
+font-size:18px;
+border:none;
+background:var(--gold);
+color:white;
+border-radius:10px;
+cursor:pointer;
+transition:0.3s;
+
+}
+
+button:hover{
+
+background:var(--deepgold);
+
+}
+
+.footer{
+
+margin-top:80px;
+font-size:22px;
+color:#b8962e;
+opacity:0;
+animation:fade 10s forwards;
+
+}
+
+@keyframes fade{
+
+to{opacity:1;}
+
+}
+
+.heart,.sparkle{
+
+position:fixed;
+pointer-events:none;
+opacity:0.4;
+animation:float 15s linear infinite;
+
+}
+
+@keyframes float{
+
+0%{transform:translateY(100vh);}
+100%{transform:translateY(-10vh);}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Letter to Lumie</h1>
+
+<div class="subtitle">“You are loved with an everlasting love.” — Jeremiah 31:3</div>
+
+<div class="letter">
+
+<p>Lumie,</p>
+
+<p>There are truths about you that were written long before you ever took your first breath. Not written in ink, but written in love. The kind of love that does not begin and does not end. The kind of love that remains.</p>
+
+<p>You are not here by accident. Scripture says, “Before I formed you in the womb I knew you” (Jeremiah 1:5). This means your existence was never random. You were known before you were seen. You were loved before you were introduced to the world. You were chosen before you ever achieved anything.</p>
+
+<p>There may be days when you question your worth. Days when you feel unseen. Days when you wonder if you are enough. But the truth about you has never changed. You are fearfully and wonderfully made (Psalm 139:14). There is no mistake in your design. No flaw in your purpose. No error in your story.</p>
+
+<p>You do not have to earn love. You do not have to compete for value. You do not have to prove your significance. Your worth was never based on performance. It was established by creation itself.</p>
+
+<p>Even in moments when you feel weak, you are not abandoned. Scripture says, “Do not fear, for I am with you… I will strengthen you and help you” (Isaiah 41:10). Strength does not mean you never feel tired. Strength means you are never alone in your weakness.</p>
+
+<p>Your future is not empty. It is held. “For I know the plans I have for you… plans to give you hope and a future” (Jeremiah 29:11). This means nothing ahead of you is without purpose. Even what you do not yet understand is being shaped into something meaningful.</p>
+
+<p>Lumie, your heart matters. Your presence matters. Your life matters.</p>
+
+<p>You are allowed to grow. You are allowed to learn. You are allowed to become. Scripture reminds you that “He who began a good work in you will carry it on to completion” (Philippians 1:6). You are not unfinished by mistake. You are unfinished by design.</p>
+
+<p>There will be seasons of waiting. Seasons of stretching. Seasons where you cannot see clearly. But even there, you are being guided. “Trust in the Lord with all your heart… and He will make your paths straight” (Proverbs 3:5–6).</p>
+
+<p>You do not have to carry everything alone.</p>
+
+<p>You do not have to be perfect to be loved.</p>
+
+<p>You do not have to be strong to be held.</p>
+
+<p>Nothing about you is invisible. Nothing about you is forgotten.</p>
+
+<p>Even now, you are growing into someone stronger than you realize. Braver than you feel. More capable than you imagine.</p>
+
+<p>Your kindness matters.</p>
+
+<p>Your faith matters.</p>
+
+<p>Your voice matters.</p>
+
+<p>Your life matters.</p>
+
+<p>And nothing — absolutely nothing — can separate you from the love of God (Romans 8:38–39).</p>
+
+<p>Not fear.</p>
+
+<p>Not failure.</p>
+
+<p>Not doubt.</p>
+
+<p>Not yesterday.</p>
+
+<p>Not tomorrow.</p>
+
+<p>You are held.</p>
+
+<p>You are guided.</p>
+
+<p>You are loved.</p>
+
+<p>And you are becoming everything you were created to be.</p>
+
+<p>Always.</p>
+
+</div>
+
+<div class="card">
+
+<div class="affirmation" id="affirmation"></div>
+
+<button onclick="nextAffirmation()">Next Affirmation</button>
+
+</div>
+
+<div class="footer">
+
+Nothing can separate you from the love of God.<br>
+— Romans 8:38–39
+
+</div>
+
+</div>
+
+<script>
+
+const affirmations=[
+
+"Lumie, you are fearfully and wonderfully made. — Psalm 139:14",
+"Lumie, you are chosen and dearly loved. — Colossians 3:12",
+"Lumie, you are God’s workmanship. — Ephesians 2:10",
+"Lumie, the Lord strengthens you. — Isaiah 41:10",
+"Lumie, you are never alone. — Deuteronomy 31:6",
+"Lumie, God has plans for your future. — Jeremiah 29:11",
+"Lumie, you are deeply loved. — Romans 8:39",
+"Lumie, you are guided in wisdom. — Proverbs 3:5–6",
+"Lumie, you are filled with purpose. — Philippians 1:6",
+"Lumie, you are strong through Christ. — Philippians 4:13",
+
+"Lumie, you are precious in His sight. — Isaiah 43:4",
+"Lumie, you are protected. — Psalm 121:7",
+"Lumie, you are never forgotten. — Isaiah 49:15",
+"Lumie, you are upheld. — Psalm 63:8",
+"Lumie, you are filled with peace. — John 14:27",
+"Lumie, you are renewed in strength. — Isaiah 40:31",
+"Lumie, you are blessed. — Numbers 6:24",
+"Lumie, you are held securely. — Psalm 18:35",
+"Lumie, you are deeply valued. — Matthew 10:31",
+"Lumie, you are comforted. — 2 Corinthians 1:3",
+
+"Lumie, you are filled with hope. — Romans 15:13",
+"Lumie, you are sustained. — Psalm 55:22",
+"Lumie, you are courageous. — Joshua 1:9",
+"Lumie, you are cared for. — 1 Peter 5:7",
+"Lumie, you are protected. — Psalm 91:4",
+"Lumie, you are guided. — Psalm 32:8",
+"Lumie, you are strengthened. — Psalm 28:7",
+"Lumie, you are loved completely. — John 3:16",
+"Lumie, you are surrounded by grace. — Hebrews 4:16",
+"Lumie, you are never abandoned. — Hebrews 13:5",
+
+"Lumie, you are radiant. — Psalm 34:5",
+"Lumie, you are secure. — Psalm 16:8",
+"Lumie, you are helped. — Psalm 46:1",
+"Lumie, you are lifted. — Psalm 3:3",
+"Lumie, you are established. — Psalm 90:17",
+"Lumie, you are filled with joy. — Psalm 16:11",
+"Lumie, you are strengthened daily. — 2 Corinthians 4:16",
+"Lumie, you are given wisdom. — James 1:5",
+"Lumie, you are enriched. — 1 Corinthians 1:5",
+"Lumie, you are victorious. — 1 Corinthians 15:57",
+
+"Lumie, you are secure in love. — Zephaniah 3:17",
+"Lumie, you are watched over. — Psalm 121:5",
+"Lumie, you are carried. — Isaiah 46:4",
+"Lumie, you are filled with grace. — John 1:16",
+"Lumie, you are safe. — Psalm 4:8",
+"Lumie, you are empowered. — Acts 1:8",
+"Lumie, you are blessed with peace. — Philippians 4:7",
+"Lumie, you are strengthened within. — Ephesians 3:16",
+"Lumie, you are never alone. — Matthew 28:20",
+"Lumie, you are cherished. — Isaiah 62:3",
+
+"Lumie, you are held in mercy. — Lamentations 3:22",
+"Lumie, you are guided in truth. — John 16:13",
+"Lumie, you are made new. — 2 Corinthians 5:17",
+"Lumie, you are filled with light. — Matthew 5:14",
+"Lumie, you are chosen. — John 15:16",
+"Lumie, you are strong. — Psalm 27:1",
+"Lumie, you are upheld. — Psalm 145:14",
+"Lumie, you are surrounded by favor. — Psalm 5:12",
+"Lumie, you are loved eternally. — Jeremiah 31:3",
+"Lumie, you are never separated from love. — Romans 8:39",
+
+"Lumie, you are sustained. — Psalm 37:24",
+"Lumie, you are filled with faith. — Hebrews 11:1",
+"Lumie, you are empowered. — Micah 3:8",
+"Lumie, you are renewed. — Romans 12:2",
+"Lumie, you are confident. — Hebrews 10:35",
+"Lumie, you are deeply known. — Psalm 139:1",
+"Lumie, you are cared for always. — Psalm 23:1",
+"Lumie, you are strengthened in love. — Ephesians 3:17",
+"Lumie, you are established. — 1 Peter 5:10",
+"Lumie, you are victorious. — Romans 8:37"
+
+];
+
+let used=[];
+let remaining=[...affirmations];
+
+function nextAffirmation(){
+
+if(remaining.length===0){
+remaining=[...affirmations];
+}
+
+const index=Math.floor(Math.random()*remaining.length);
+
+document.getElementById("affirmation").innerText=remaining[index];
+
+remaining.splice(index,1);
+
+}
+
+nextAffirmation();
+
+</script>
+
+</body>
+</html>
